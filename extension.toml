@@ -1,0 +1,9 @@
+id = "zed-themes-installer"
+name = "Zed Themes Installer"
+version = "0.6.0"
+schema_version = 1
+authors = ["Devem Software <devem.software@gmail.com>"]
+description = "Lista e instala temas directamente desde zed-themes.com en Zed"
+repository = "https://github.com/tu-usuario/zed-themes-installer"
+
+[context_servers.zed-themes]

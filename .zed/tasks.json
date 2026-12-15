@@ -1,0 +1,11 @@
+[
+  {
+    "label": "Zed Themes: Explorar y previsualizar",
+    "command": "node",
+    "args": ["mcp/server.mjs", "browse"],
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "on_success"
+  }
+]
